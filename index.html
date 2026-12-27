@@ -109,6 +109,30 @@ h1 .orange{color:var(--orange);text-shadow:0 0 44px rgba(255,106,19,.35)}
 .footer-inner a{color:#ffb27a;text-decoration:none;font-weight:600}
 .footer-inner a:hover{color:#fff}
 .footer-meta{display:flex;flex-direction:column;gap:8px;align-items:flex-end;text-align:right}
+.ico{text-decoration:none;color:inherit;cursor:pointer;transition:border-color .15s,transform .15s,box-shadow .15s}
+.ico:hover{border-color:var(--orange);transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.45)}
+.detail{margin-top:26px}
+body.detail-open main.wrap > section:not(.detail){display:none}
+body.detail-open .site-footer{display:none}
+.detail-back{display:inline-flex;align-items:center;gap:8px;margin-bottom:16px;font-size:14px;font-weight:700;color:#ffb27a;text-decoration:none}
+.detail-back:hover{color:#fff}
+.detail-card{position:relative;max-width:860px;padding:32px;border-radius:26px;border:1px solid rgba(255,122,26,.22);background:radial-gradient(700px 380px at 90% 0,rgba(255,106,19,.16),transparent 65%),linear-gradient(180deg,rgba(23,17,14,.94),rgba(13,9,8,.94));box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.detail-head{display:flex;gap:18px;align-items:flex-start;padding-right:46px}
+.detail-ico{width:112px;height:112px;border-radius:22px}
+.detail-ico svg{width:96px;height:96px}
+.detail-title{margin:0;font-family:var(--font-display);font-weight:900;font-style:italic;font-size:clamp(26px,4vw,42px);line-height:1.03;letter-spacing:-.01em;color:var(--white);overflow-wrap:anywhere}
+.detail-title em{font-style:normal;font-family:var(--font-body);font-weight:700;font-size:15px;color:#ffb27a;margin-left:8px;white-space:normal;overflow-wrap:anywhere}
+.detail-head .by{margin-top:9px;font-size:13.5px}
+.detail-desc{margin:22px 0 0;font-size:16.5px;line-height:1.65;color:#d8cdc5;overflow-wrap:anywhere}
+.detail-req{margin-top:18px}
+.detail-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:22px}
+.detail-meta div{padding:11px 13px;border-radius:12px;background:rgba(255,255,255,.035);border:1px solid var(--line);min-width:0}
+.detail-meta span{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.detail-meta b{display:block;margin-top:4px;font-size:13.5px;font-weight:700;color:var(--white);overflow-wrap:anywhere}
+.detail-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07)}
+.detail-actions .dl{font-size:13px;padding:13px 22px}
+.detail-link{font-size:13px;font-weight:700;color:#ffb27a;text-decoration:none}
+.detail-link:hover{color:#fff}
 @media (max-width:960px){.steps{grid-template-columns:1fr}}
 @media (max-width:760px){
   .wrap{padding:0 14px}
@@ -120,8 +144,13 @@ h1 .orange{color:var(--orange);text-shadow:0 0 44px rgba(255,106,19,.35)}
   .section{margin-top:46px}
   .footer-meta{align-items:flex-start;text-align:left}
   .footer-inner{padding:24px 0 28px}
+  .detail-card{padding:22px 18px;border-radius:20px}
+  .detail-head{gap:14px;padding-right:38px}
+  .detail-ico{width:84px;height:84px;border-radius:16px}
+  .detail-ico svg{width:64px;height:64px}
+  .detail-desc{font-size:15.5px}
 }
-@media (prefers-reduced-motion:reduce){.card,.chip,.dl{transition:none}}
+@media (prefers-reduced-motion:reduce){.card,.chip,.dl,.ico{transition:none}}
 </style>
 </head>
 <body id="top">
@@ -149,6 +178,7 @@ h1 .orange{color:var(--orange);text-shadow:0 0 44px rgba(255,106,19,.35)}
 </header>
 
 <main class="wrap">
+  <section class="detail" id="detail" hidden></section>
   <section class="hero" aria-labelledby="pageTitle">
     <p class="kicker">Моды, шейдеры и паки · Minecraft 1.21.1</p>
     <h1 id="pageTitle">СКАЧИВАЙ <span class="orange">НАПРЯМУЮ</span></h1>
@@ -1018,7 +1048,7 @@ function cardHTML(m){
     '<button class="save-btn' + (on ? " is-saved" : "") + '" type="button" data-fav="' + esc(m.f) + '" aria-pressed="' + on + '" aria-label="' + lab + '" title="' + lab + '">' +
       '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="' + BOOKMARK_PATH + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>' +
     '</button>' +
-    '<div class="head"><span class="ico">' + pixelIcon(m.n) + '</span><div><h3>' + esc(m.n) + '<em>v' + esc(m.v) + '</em></h3>' +
+    '<div class="head"><a class="ico" href="#mod=' + encodeURIComponent(m.f) + '" target="_blank" rel="noopener" aria-label="Открыть описание: ' + esc(m.n) + '" title="Открыть описание в новой вкладке">' + pixelIcon(m.n) + '</a><div><h3>' + esc(m.n) + '<em>v' + esc(m.v) + '</em></h3>' +
     '<p class="by">автор: ' + esc(m.a) + ' · лицензия <b>' + esc(m.lic) + '</b> · ' + esc(m.g || "Fabric · 1.21.1") + '</p></div></div>' +
     '<p class="desc">' + esc(m.d) + '</p>' +
     (m.req ? '<p class="req">' + esc(m.req).replace("официальной странице Modrinth", '<a href="' + esc(m.reqUrl) + '" target="_blank" rel="noopener">официальной странице Modrinth ↗</a>') + '</p>' : "") +
@@ -1058,13 +1088,15 @@ chipsEl.addEventListener("click", function(e){
   chipsEl.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed", String(c === b)); });
   render();
 });
-listEl.addEventListener("click", function(e){
+function favClick(e){
   var btn = e.target.closest("[data-fav]"); if (!btn) return;
   var f = btn.getAttribute("data-fav");
   if (fav[f]) delete fav[f]; else fav[f] = true;
   persistFav(); updateFavUI();
-  if (activeGroup === "fav") render(); else setSaveState(btn, !!fav[f]);
-});
+  setSaveState(btn, !!fav[f]);
+  if (activeGroup === "fav") render();
+}
+listEl.addEventListener("click", favClick);
 if (navFavEl){
   navFavEl.addEventListener("click", function(){
     activeGroup = "fav"; query = ""; qEl.value = "";
@@ -1073,6 +1105,70 @@ if (navFavEl){
 }
 qEl.addEventListener("input", function(){ query = qEl.value; render(); });
 renderChips(); render(); updateFavUI();
+
+/* ---------- страница описания мода (#mod=<файл>, открывается в новой вкладке) ---------- */
+var detailEl = document.getElementById("detail"), baseTitle = document.title;
+function detailHTML(m){
+  var kb = Math.round(m.s / 1024) + " КБ";
+  var ext = m.f.split(".").pop();
+  var on = !!fav[m.f], lab = on ? "Убрать из избранного" : "В избранное";
+  return '<a class="detail-back" href="#files">← Все файлы</a>' +
+    '<article class="detail-card">' +
+      '<button class="save-btn' + (on ? " is-saved" : "") + '" type="button" data-fav="' + esc(m.f) + '" aria-pressed="' + on + '" aria-label="' + lab + '" title="' + lab + '">' +
+        '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="' + BOOKMARK_PATH + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>' +
+      '</button>' +
+      '<div class="detail-head"><span class="ico detail-ico">' + pixelIcon(m.n) + '</span><div>' +
+        '<h2 class="detail-title">' + esc(m.n) + '<em>v' + esc(m.v) + '</em></h2>' +
+        '<p class="by">автор: ' + esc(m.a) + ' · лицензия <b>' + esc(m.lic) + '</b> · ' + esc(m.g || "Fabric · 1.21.1") + '</p>' +
+      '</div></div>' +
+      '<p class="detail-desc">' + esc(m.d) + '</p>' +
+      (m.req ? '<p class="req detail-req">' + esc(m.req).replace("официальной странице Modrinth", '<a href="' + esc(m.reqUrl) + '" target="_blank" rel="noopener">официальной странице Modrinth ↗</a>') + '</p>' : "") +
+      '<div class="detail-meta">' +
+        '<div><span>Файл</span><b>' + esc(m.f) + '</b></div>' +
+        '<div><span>Размер</span><b>' + kb + ' · .' + esc(ext) + '</b></div>' +
+        '<div><span>Версия</span><b>' + esc(m.v) + '</b></div>' +
+        '<div><span>Лицензия</span><b>' + esc(m.licId || m.lic) + '</b></div>' +
+      '</div>' +
+      '<div class="detail-actions">' +
+        '<a class="dl" href="' + encodeURI(m.f) + '" download="' + esc(m.f) + '"><span>Скачать .' + esc(ext) + ' ↓</span></a>' +
+        '<a class="detail-link" href="' + esc(m.proj) + '" target="_blank" rel="noopener">Страница на Modrinth ↗</a>' +
+        (m.src ? '<a class="detail-link" href="' + esc(m.src) + '" target="_blank" rel="noopener">Исходный код ↗</a>' : "") +
+      '</div>' +
+    '</article>';
+}
+function openDetail(m){
+  detailEl.innerHTML = detailHTML(m);
+  detailEl.hidden = false;
+  document.body.classList.add("detail-open");
+  document.title = m.n + " — ModHub Files";
+  window.scrollTo(0, 0);
+}
+function closeDetail(){
+  var was = document.body.classList.contains("detail-open");
+  detailEl.hidden = true; detailEl.innerHTML = "";
+  if (was){
+    document.body.classList.remove("detail-open"); document.title = baseTitle; render();
+    var id = (window.location.hash || "").replace("#", "");
+    var el = id ? document.getElementById(id) : null;
+    if (el) el.scrollIntoView();
+  }
+}
+function findFileByHash(){
+  var h = window.location.hash || "";
+  if (h.indexOf("#mod=") !== 0) return null;
+  var f = "";
+  try { f = decodeURIComponent(h.slice(5)); } catch (e) { return null; }
+  for (var i = 0; i < FILES.length; i++) if (FILES[i].f === f) return FILES[i];
+  return null;
+}
+function route(){
+  var m = findFileByHash();
+  if (m){ openDetail(m); return; }
+  closeDetail();
+}
+detailEl.addEventListener("click", favClick);
+window.addEventListener("hashchange", route);
+route();
 
 /* ---------- фон: летающие блоки — дёрн, бедрок и плачущий обсидиан ---------- */
 (function(){
