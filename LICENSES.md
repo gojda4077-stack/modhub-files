@@ -37,26 +37,56 @@
 | `marlowww-plus-1.21.11.zip` | Marlowww+ (ресурс-пак) | KhayHank | 1.21.11 | GPL-3.0-or-later | страница Modrinth |
 | `fast-better-grass-26.2.zip` | Fast Better Grass (ресурс-пак) | robotkoer | 26.2 | MIT | https://github.com/Fabulously-Optimized/fabulously-optimized |
 | `default-dark-mode-2026.12.0-1.21.2.zip` | Default Dark Mode (ресурс-пак) | nebulr | 2026.12.0 | CC-BY-NC-SA-4.0 | https://github.com/nebuIr/Default-Dark-Mode |
+| `fabric-api-0.116.19+1.21.1.jar` | Fabric API | modmuss50 | 0.116.19+1.21.1 | Apache-2.0 | https://github.com/FabricMC/fabric-api |
+| `ferritecore-7.0.3-fabric.jar` | FerriteCore | malte0811 | 7.0.3-fabric | MIT | https://github.com/malte0811/FerriteCore |
+| `ImmediatelyFast-Fabric-1.6.15+1.21.1.jar` | ImmediatelyFast | RaphiMC | 1.6.15+1.21.1-fabric | LGPL-3.0-or-later | https://github.com/RaphiMC/ImmediatelyFast |
+| `cloth-config-15.0.166-fabric.jar` | Cloth Config API | shedaniel | 15.0.166+fabric | LGPL-3.0-only | https://github.com/shedaniel/ClothConfig/ |
+| `architectury-13.0.12-fabric.jar` | Architectury API | MaxNeedsSnacks | 13.0.12+fabric | LGPL-3.0-only | https://github.com/architectury/architectury |
+| `moreculling-fabric-1.21.1-1.0.11.jar` | More Culling | FX | 1.0.11 | GPL-3.0-only | https://github.com/fxmorin/moreculling |
+| `dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar` | Dynamic FPS | juliand665 | 3.11.4 | MIT | https://go.lostluma.net/dynamic-fps-source |
+| `krypton-0.2.8.jar` | Krypton | astei | 0.2.8 | LGPL-3.0-only | https://github.com/astei/krypton |
+| `language-reload-1.7.6+1.21.1.jar` | Language Reload | Jerozgen | 1.7.6+1.21.1 | MIT | https://github.com/Jerozgen/LanguageReload |
+| `Clumps-fabric-1.21.1-19.0.0.1.jar` | Clumps | jaredlll08 | 19.0.0.1 | MIT | https://github.com/jaredlll08/Clumps |
+| `Searchables-fabric-1.21.1-1.0.2.jar` | Searchables | jaredlll08 | 1.0.2 | MIT | https://github.com/jaredlll08/searchables |
+| `Controlling-fabric-1.21.1-19.0.7.jar` | Controlling | jaredlll08 | 19.0.7 | MIT | https://github.com/jaredlll08/Controlling |
+| `shulkerboxtooltip-fabric-5.1.9+1.21.1.jar` | Shulker Box Tooltip | MisterPeModder | 5.1.9+1.21.1-fabric | MIT | https://github.com/MisterPeModder/ShulkerBoxTooltip |
+| `Debugify-1.21.1+1.1.jar` | Debugify | isxander | 1.21.1+1.1 | LGPL-3.0-only | https://github.com/isXander/Debugify/ |
+| `BetterF3-11.0.3-Fabric-1.21.1.jar` | BetterF3 | TreyRuffy | 11.0.3 | MIT | https://github.com/TreyRuffy/BetterF3 |
+| `modelfix-1.21-1.6-fabric.jar` | Model Gap Fix | MehVahdJukaar | 1.21-1.6 | GPL-3.0-only | https://github.com/MehVahdJukaar/modefix-multi |
+| `visuality-0.7.7+1.21.jar` | Visuality | PinkGoosik | 0.7.7+1.21 | MIT | https://github.com/PinkGoosik/visuality |
+| `cwb-5.0.1+1.21.0.fabric.jar` | Cubes Without Borders | Kira-NT | 5.0.1+1.21.0.fabric | MIT | https://github.com/Kira-NT/cubes-without-borders |
+| `fallingleaves-1.17.1+1.21.1.jar` | Falling Leaves | Fourmisain | 1.17.1+1.21.1 | MIT | https://github.com/Fourmisain/fallingleaves |
+| `polymorph-fabric-1.1.0+1.21.1.jar` | Polymorph | TheIllusiveC4 | 1.1.0+1.21.1 | LGPL-3.0-or-later | https://github.com/illusivesoulworks/polymorph |
+| `bettermounthud-1.2.4.jar` | Better Mount HUD | Lortseam | 1.2.4 | GPL-3.0-only | https://github.com/Lortseam/better-mount-hud |
+| `enhancedblockentities-0.10.2+1.21.jar` | Enhanced Block Entities | FoundationGames | 0.10.2+1.21 | LGPL-3.0-only | https://github.com/FoundationGames/EnhancedBlockEntities |
+| `fastquit-3.0.0+1.20.6.jar` | FastQuit | contaria | 3.0.0+1.20.6 | MIT | https://github.com/contariaa/FastQuit |
+| `athena-fabric-1.21.1-4.0.6.jar` | Athena | ThatGravyBoat, CodexAdrian | 4.0.6 | MIT | https://github.com/terrarium-earth/Athena |
+| `chatanimation-fabric-1.3.6+mc1.21.jar` | Chat Animation [Smooth Chat] | Ezzenix | 1.3.6+fabric-1.21 | MIT | https://github.com/Ezzenix/ChatAnimation |
+| `yosbr-0.1.2.jar` | Your Options Shall Be Respected (YOSBR) | shedaniel | 0.1.2 | LGPL-3.0-only | https://github.com/shedaniel/your-options-shall-be-respected |
+| `particlerain-4.0.5+1.21.1-fabric.jar` | Particle Rain | PigCart | v4.0.5+1.21.1-fabric | MIT | https://github.com/PigCart/particle-rain |
+| `BadOptimizations-3.0.1-1.20.6-1.21.8.jar` | BadOptimizations | thosea | 3.0.1 | ISC | https://github.com/imthosea/BadOptimizations/ |
+| `emi-1.1.24+1.21.1+fabric.jar` | EMI | Emi | 1.1.24+1.21.1+fabric | MIT | https://github.com/emilyploszaj/emi/ |
+| `yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar` | YetAnotherConfigLib (YACL) | isxander | 3.8.2+1.21.1-fabric | LGPL-3.0-or-later | https://github.com/isXander/YetAnotherConfigLib |
 
 Страницы проектов на Modrinth: `https://modrinth.com/mod/<slug>`, `https://modrinth.com/shader/<slug>` или `https://modrinth.com/resourcepack/<slug>`.
 
 ## LGPL-3.0-only
 
-Относится к файлам: Iris Shaders, Sodium Extra, Lithium, ModernFix, Continuity, [EMF] Entity Model Features, [ETF] Entity Texture Features, Zoomify, Litematica, FallingTree, Carry On, PatPat.
+Относится к файлам: Iris Shaders, Sodium Extra, Lithium, ModernFix, Continuity, [EMF] Entity Model Features, [ETF] Entity Texture Features, Zoomify, Litematica, FallingTree, Carry On, PatPat, Cloth Config API, Architectury API, Krypton, Debugify, Enhanced Block Entities, Your Options Shall Be Respected (YOSBR).
 
 Программное обеспечение распространяется на условиях GNU Lesser General Public License версии 3 только. Полный текст лицензии — в файле [`LICENSE-LGPL-3.0.txt`](LICENSE-LGPL-3.0.txt) (источник: https://www.gnu.org/licenses/lgpl-3.0.txt). Исходный код каждого проекта доступен по ссылкам из таблицы выше — вы можете получить его и пересобрать моды в соответствии с условиями лицензии. Файлы не изменялись.
 
 ## LGPL-3.0-or-later
 
-Относится к файлу: MakeUp - Ultra Fast.
+Относится к файлам: MakeUp - Ultra Fast, ImmediatelyFast, Polymorph, YetAnotherConfigLib (YACL).
 
-Распространяется на условиях GNU Lesser General Public License версии 3 или любой более поздней версии. Текст лицензии — в файле [`LICENSE-LGPL-3.0.txt`](LICENSE-LGPL-3.0.txt). Исходный код: https://github.com/javiergcim/MakeUpUltraFast. Файл не изменялся.
+Распространяется на условиях GNU Lesser General Public License версии 3 или любой более поздней версии. Текст лицензии — в файле [`LICENSE-LGPL-3.0.txt`](LICENSE-LGPL-3.0.txt). Исходный код каждого проекта — по ссылкам из таблицы выше. Файлы не изменялись.
 
 ## GPL-3.0-only
 
-Относится к файлу: Sound Physics Remastered.
+Относится к файлам: Sound Physics Remastered, More Culling, Model Gap Fix, Better Mount HUD.
 
-Программное обеспечение распространяется на условиях GNU General Public License версии 3 только. Полный текст лицензии — в файле [`LICENSE-GPL-3.0.txt`](LICENSE-GPL-3.0.txt) (источник: https://www.gnu.org/licenses/gpl-3.0.txt). Исходный код доступен по ссылке из таблицы выше. Файл не изменялся.
+Программное обеспечение распространяется на условиях GNU General Public License версии 3 только. Полный текст лицензии — в файле [`LICENSE-GPL-3.0.txt`](LICENSE-GPL-3.0.txt) (источник: https://www.gnu.org/licenses/gpl-3.0.txt). Исходный код доступен по ссылкам из таблицы выше. Файлы не изменялись.
 
 ## GPL-3.0-or-later
 
@@ -78,7 +108,7 @@ GNU Affero General Public License версии 3 только. Полный те
 
 ## MIT
 
-Относится к файлам: Mod Menu (Prospector), Reese's Sodium Options (FlashyReese), Cull Leaves (Motschen), Freecam (hashalite), e4mc (vgskye), Accurate Block Placement Reborn (Kaddicus), Mellow (TheCMK), Motschen's Better Leaves (Motschen), Fast Better Grass (robotkoer).
+Относится к файлам: Mod Menu (Prospector), Reese's Sodium Options (FlashyReese), Cull Leaves (Motschen), Freecam (hashalite), e4mc (vgskye), Accurate Block Placement Reborn (Kaddicus), Mellow (TheCMK), Motschen's Better Leaves (Motschen), Fast Better Grass (robotkoer), FerriteCore (malte0811), Dynamic FPS (juliand665), Language Reload (Jerozgen), Clumps (jaredlll08), Searchables (jaredlll08), Controlling (jaredlll08), Shulker Box Tooltip (MisterPeModder), BetterF3 (TreyRuffy), Visuality (PinkGoosik), Cubes Without Borders (Kira-NT), Falling Leaves (Fourmisain), FastQuit (contaria), Athena (ThatGravyBoat, CodexAdrian), Chat Animation [Smooth Chat] (Ezzenix), Particle Rain (PigCart), EMI (Emi).
 
 ```text
 MIT License
@@ -172,6 +202,37 @@ For more information, please refer to <https://unlicense.org/>
 Относится к файлам: Jade (Snownee), New Glowing Ores (GridExpert), Default Dark Mode (nebulr).
 
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. Файлы распространяются без изменений, только для некоммерческого использования, с указанием авторов. Полный текст лицензии: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.ru. Страницы проектов на Modrinth: `https://modrinth.com/mod/jade`, `https://modrinth.com/resourcepack/new-glowing-ores`, `https://modrinth.com/resourcepack/default-dark-mode`.
+
+## Apache-2.0
+
+Относится к файлу: Fabric API (modmuss50).
+
+Apache License, Version 2.0. Полный текст — в файле [`LICENSE-APACHE-2.0.txt`](LICENSE-APACHE-2.0.txt) (источник: https://www.apache.org/licenses/LICENSE-2.0.txt). Исходный код: https://github.com/FabricMC/fabric-api. Файл не изменялся; уведомления об авторских правах — в репозитории проекта.
+
+## ISC
+
+Относится к файлу: BadOptimizations (thosea).
+
+```text
+ISC License
+
+Copyright 2026 Thosea (github.com/imthosea)
+
+Permission to use, copy, modify, and/or distribute this software
+for any purpose with or without fee is hereby granted,
+provided that the above copyright notice and this permission notice
+appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+```
+
+Полный текст также в файле [`LICENSE-ISC.txt`](LICENSE-ISC.txt) (источник: https://github.com/imthosea/BadOptimizations/blob/main/LICENSE). Файл не изменялся.
 
 ## Примечания
 
