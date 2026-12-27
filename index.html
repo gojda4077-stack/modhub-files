@@ -67,7 +67,7 @@ h1 .orange{color:var(--orange);text-shadow:0 0 44px rgba(255,106,19,.35)}
 .card{position:relative;display:flex;flex-direction:column;gap:12px;padding:20px;border-radius:18px;background:linear-gradient(180deg,rgba(23,17,14,.92),rgba(14,10,9,.92));border:1px solid rgba(255,255,255,.07);transition:border-color .18s,box-shadow .18s,transform .18s}
 .card:hover{border-color:rgba(255,122,26,.45);box-shadow:0 18px 44px rgba(0,0,0,.5);transform:translateY(-3px)}
 .head{display:flex;gap:13px;align-items:flex-start}
-.ico{flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(255,122,26,.22),rgba(255,90,10,.05));border:1px solid rgba(255,122,26,.32)}
+.ico{flex:none;width:72px;height:72px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(255,122,26,.22),rgba(255,90,10,.05));border:1px solid rgba(255,122,26,.32)}
 .card h3{margin:1px 0 0;font-size:18px;font-weight:700;line-height:1.22;letter-spacing:-.01em;color:var(--white);overflow-wrap:anywhere}
 .card h3 em{font-style:normal;font-weight:600;font-size:12.5px;color:#ffb27a;margin-left:6px;white-space:normal;overflow-wrap:anywhere}
 .by{margin:5px 0 0;font-size:12.5px;color:var(--dim)}
@@ -942,18 +942,40 @@ function pixelIcon(name){
   for (i = 0; i < 16; i++){ a.push([]); for (j = 0; j < 16; j++) a[i].push("."); }
   if (ICON_DRAW[name]) ICON_DRAW[name](a);
   else { RR(a, 2, 2, 12, 12, "k"); T(a, [[8,2],[14,6],[8,10],[2,6]], "l"); T(a, [[2,6.5],[8,10.5],[8,14],[2,10]], "T"); T(a, [[8,10.5],[14,6.5],[14,10],[8,14]], "u"); }
-  var groups = {}, order = [], s = '<svg viewBox="0 0 16 16" width="38" height="38" aria-hidden="true" shape-rendering="crispEdges">';
-  for (i = 0; i < 16; i++){
-    var x = 0;
-    while (x < 16){
-      var ch = a[i][x]; if (ch === "."){ x++; continue; }
-      var x2 = x; while (x2 < 16 && a[i][x2] === ch) x2++;
+  // Scale2x: 16×16 -> 32×32 со сглаженными диагоналями и округлениями
+  function at(x, y){ return (x < 0 || x > 15 || y < 0 || y > 15) ? "." : a[y][x]; }
+  var b = [];
+  for (i = 0; i < 32; i++){ b.push([]); for (j = 0; j < 32; j++) b[i].push("."); }
+  for (var y = 0; y < 16; y++) for (var x = 0; x < 16; x++){
+    var P0 = a[y][x], A = at(x, y - 1), B = at(x + 1, y), C = at(x - 1, y), D = at(x, y + 1);
+    b[y * 2][x * 2] = (C === A && C !== D && A !== B) ? A : P0;
+    b[y * 2][x * 2 + 1] = (A === B && A !== C && B !== D) ? B : P0;
+    b[y * 2 + 1][x * 2] = (D === C && D !== B && C !== A) ? C : P0;
+    b[y * 2 + 1][x * 2 + 1] = (B === D && B !== C && D !== A) ? D : P0;
+  }
+  var groups = {}, order = [], hi = "", sh = "", s = '<svg viewBox="0 0 32 32" width="64" height="64" aria-hidden="true" shape-rendering="crispEdges">';
+  function isDark(xx, yy){ var c = (xx < 0 || xx > 31 || yy < 0 || yy > 31) ? "." : b[yy][xx]; return c === "." || c === "k"; }
+  for (y = 0; y < 32; y++){
+    x = 0;
+    while (x < 32){
+      var ch = b[y][x];
+      if (ch === "."){ x++; continue; }
+      var x2 = x; while (x2 < 32 && b[y][x2] === ch) x2++;
       if (!groups[ch]){ groups[ch] = ""; order.push(ch); }
-      groups[ch] += "M" + x + " " + i + "h" + (x2 - x) + "v1h-" + (x2 - x) + "z";
+      groups[ch] += "M" + x + " " + y + "h" + (x2 - x) + "v1h-" + (x2 - x) + "z";
       x = x2;
     }
   }
   for (i = 0; i < order.length; i++){ var cc = order[i]; s += '<path fill="' + (ICON_HEX[cc] || "#ff8a2a") + '" d="' + groups[cc] + '"/>'; }
+  // объём: блик у верхней/левой кромки и тень у нижней/правой
+  for (y = 0; y < 32; y++) for (x = 0; x < 32; x++){
+    var c0 = b[y][x];
+    if (c0 === "." || c0 === "k") continue;
+    if (isDark(x, y - 1) || isDark(x - 1, y)) hi += "M" + x + " " + y + "h1v1h-1z";
+    else if (isDark(x, y + 1) || isDark(x + 1, y)) sh += "M" + x + " " + y + "h1v1h-1z";
+  }
+  if (hi) s += '<path fill="#fff" fill-opacity=".18" d="' + hi + '"/>';
+  if (sh) s += '<path fill="#000" fill-opacity=".22" d="' + sh + '"/>';
   s += "</svg>";
   ICON_CACHE[name] = s;
   return s;
