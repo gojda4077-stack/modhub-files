@@ -1,32 +1,56 @@
 # ModHub Files — лицензии и авторы
 
-На этой странице собраны файлы модов для Minecraft 1.21.1 (Fabric), которые авторы распространяют по открытым лицензиям. Файлы скачаны с Modrinth без изменений, контрольные суммы SHA-1 сверены при загрузке. Ниже — атрибуция, ссылки на исходный код и тексты лицензий.
+На этой странице собраны файлы модов, шейдеров и ресурс-паков для Minecraft 1.21.1, которые авторы распространяют по открытым лицензиям. Файлы скачаны с Modrinth без изменений, контрольные суммы SHA-1 сверены при загрузке. Ниже — атрибуция, ссылки на исходный код и тексты лицензий.
 
 ## Атрибуция файлов
 
-| Файл | Мод | Автор | Версия | Лицензия | Исходный код |
+| Файл | Мод / пак | Автор | Версия | Лицензия | Исходный код |
 |---|---|---|---|---|---|
 | `iris-fabric-1.8.14-beta.1-mc1.21.1.jar` | Iris Shaders | coderbot | 1.8.14-beta.1 | LGPL-3.0-only | https://github.com/IrisShaders/Iris |
+| `sodium-extra-fabric-0.9.7-mc1.21.1.jar` | Sodium Extra | FlashyReese | 0.9.7 | LGPL-3.0-only | https://github.com/FlashyReese/sodium-extra-fabric |
+| `reeses-sodium-options-fabric-2.2.9-mc1.21.1.jar` | Reese's Sodium Options | FlashyReese | 2.2.9 | MIT | https://github.com/FlashyReese/reeses-sodium-options |
 | `lithium-fabric-0.15.4-mc1.21.1.jar` | Lithium | jellysquid3 | 0.15.4 | LGPL-3.0-only | https://github.com/caffeinemc/lithium-fabric |
+| `modernfix-fabric-5.25.1-mc1.21.1.jar` | ModernFix | embeddedt | 5.25.1 | LGPL-3.0-only | https://github.com/embeddedt/ModernFix |
+| `cullleaves-fabric-4.1.1-1.21.1.jar` | Cull Leaves | Motschen | 4.1.1 | MIT | https://github.com/TeamMidnightDust/CullLeaves |
+| `continuity-3.0.0-1.21.jar` | Continuity | Pepper_Bell | 3.0.0 | LGPL-3.0-only | https://github.com/PepperCode1/Continuity |
+| `entity_model_features-3.3.17-1.21-fabric.jar` | [EMF] Entity Model Features | Traben | 3.3.17 | LGPL-3.0-only | https://github.com/Traben-0/Entity_Model_Features |
+| `entity_texture_features-7.2.11-1.21-fabric.jar` | [ETF] Entity Texture Features | Traben | 7.2.11 | LGPL-3.0-only | https://github.com/Traben-0/Entity_Texture_Features |
+| `sound-physics-remastered-fabric-1.21.1-1.5.5.jar` | Sound Physics Remastered | henkelmax | 1.5.5 (beta) | GPL-3.0-only | https://github.com/henkelmax/sound-physics-remastered |
 | `modmenu-11.0.5.jar` | Mod Menu | Prospector | 11.0.5 | MIT | https://github.com/TerraformersMC/ModMenu |
 | `MouseTweaks-fabric-mc1.21-2.26.jar` | Mouse Tweaks | YaLTeR | 2.26 | BSD-3-Clause | https://github.com/YaLTeR/MouseTweaks |
 | `appleskin-fabric-mc1.21-3.0.6.jar` | AppleSkin | squeek502 | 3.0.6 | Unlicense | https://github.com/squeek502/AppleSkin |
-| `cullleaves-fabric-4.1.1-1.21.1.jar` | Cull Leaves | Motschen | 4.1.1 | MIT | https://github.com/TeamMidnightDust/CullLeaves |
 | `freecam-fabric-1.3.0-mc1.21.jar` | Freecam | hashalite | 1.3.0 | MIT | https://github.com/MinecraftFreecam/Freecam |
-| `modernfix-fabric-5.25.1-mc1.21.1.jar` | ModernFix | embeddedt | 5.25.1 | LGPL-3.0-only | https://github.com/embeddedt/ModernFix |
 | `zoomify-2.15.2-1.21.1.jar` | Zoomify (Zoom) | isxander | 2.15.2 | LGPL-3.0-only | https://github.com/isXander/Zoomify |
 | `litematica-fabric-1.21-0.19.61.jar` | Litematica | masa | 0.19.61 | LGPL-3.0-only | https://github.com/sakura-ryoko/litematica |
+| `Jade-1.21.1-Fabric-15.10.6.jar` | Jade | Snownee | 15.10.6 | CC-BY-NC-SA-4.0 | https://github.com/Snownee/Jade |
+| `chat_heads-0.15.7-fabric-1.21.jar` | Chat Heads | dzwdz | 0.15.7 | MPL-2.0 | https://github.com/dzwdz/chat_heads |
+| `e4mc-fabric-6.2.3.jar` | e4mc | vgskye | 6.2.3 | MIT | https://github.com/vgskye/e4mc-minecraft-architectury |
 | `FallingTree-1.21.1-1.21.1.11.jar` | FallingTree | Rakambda | 1.21.1.11 | LGPL-3.0-only | https://github.com/RakambdaOrg/FallingTree |
+| `veinminer-fabric-2.14.1-1.21.1.jar` | VeinMiner | Miraculixx | 2.14.1 | AGPL-3.0-only | https://github.com/MiraculixxT/Veinminer |
 | `carryon-fabric-1.21.1-2.2.8.jar` | Carry On | Tschipp | 2.2.8 | LGPL-3.0-only | https://github.com/Tschipp/CarryOn |
-| `sound-physics-remastered-fabric-1.21.1-1.5.5.jar` | Sound Physics Remastered | henkelmax | 1.5.5 (beta) | GPL-3.0-only | https://github.com/henkelmax/sound-physics-remastered |
+| `AccurateBlockPlacement-Reborn-1.4.10-mc-1.20.5-1.21.1.jar` | Accurate Block Placement Reborn | Kaddicus | 1.4.10 | MIT | https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn |
+| `PatPat-1.3.1-1.21.1-fabric.jar` | PatPat [Mod & Plugin] | LopyMine | 1.3.1 | LGPL-3.0-only | https://github.com/LopyMine/PatPat |
+| `mellow-3.5.1.zip` | Mellow (шейдер) | TheCMK | 3.5.1 | MIT | https://codeberg.org/TheCMK/mellow-shader |
+| `makeup-ultra-fast-9.6b.zip` | MakeUp - Ultra Fast (шейдер) | KDXavier | 9.6b | LGPL-3.0-or-later | https://github.com/javiergcim/MakeUpUltraFast |
+| `new-glowing-ores-2.0-1.21-border.zip` | New Glowing Ores (ресурс-пак) | GridExpert | 2.0 Border | CC-BY-NC-SA-4.0 | страница Modrinth |
+| `better-leaves-9.6.zip` | Motschen's Better Leaves (ресурс-пак) | Motschen | 9.6 | MIT | https://github.com/TeamMidnightDust/BetterLeavesLite |
+| `marlowww-plus-1.21.11.zip` | Marlowww+ (ресурс-пак) | KhayHank | 1.21.11 | GPL-3.0-or-later | страница Modrinth |
+| `fast-better-grass-26.2.zip` | Fast Better Grass (ресурс-пак) | robotkoer | 26.2 | MIT | https://github.com/Fabulously-Optimized/fabulously-optimized |
+| `default-dark-mode-2026.12.0-1.21.2.zip` | Default Dark Mode (ресурс-пак) | nebulr | 2026.12.0 | CC-BY-NC-SA-4.0 | https://github.com/nebuIr/Default-Dark-Mode |
 
-Страницы проектов на Modrinth: `https://modrinth.com/mod/<slug>` (iris, lithium, modmenu, jei, mouse-tweaks, appleskin, cull-leaves, freecam, modernfix, zoomify, litematica, fallingtree, carry-on, sound-physics-remastered).
+Страницы проектов на Modrinth: `https://modrinth.com/mod/<slug>`, `https://modrinth.com/shader/<slug>` или `https://modrinth.com/resourcepack/<slug>`.
 
 ## LGPL-3.0-only
 
-Относится к файлам: Iris Shaders, Lithium, ModernFix, Zoomify, Litematica, FallingTree, Carry On.
+Относится к файлам: Iris Shaders, Sodium Extra, Lithium, ModernFix, Continuity, [EMF] Entity Model Features, [ETF] Entity Texture Features, Zoomify, Litematica, FallingTree, Carry On, PatPat.
 
 Программное обеспечение распространяется на условиях GNU Lesser General Public License версии 3 только. Полный текст лицензии — в файле [`LICENSE-LGPL-3.0.txt`](LICENSE-LGPL-3.0.txt) (источник: https://www.gnu.org/licenses/lgpl-3.0.txt). Исходный код каждого проекта доступен по ссылкам из таблицы выше — вы можете получить его и пересобрать моды в соответствии с условиями лицензии. Файлы не изменялись.
+
+## LGPL-3.0-or-later
+
+Относится к файлу: MakeUp - Ultra Fast.
+
+Распространяется на условиях GNU Lesser General Public License версии 3 или любой более поздней версии. Текст лицензии — в файле [`LICENSE-LGPL-3.0.txt`](LICENSE-LGPL-3.0.txt). Исходный код: https://github.com/javiergcim/MakeUpUltraFast. Файл не изменялся.
 
 ## GPL-3.0-only
 
@@ -34,9 +58,27 @@
 
 Программное обеспечение распространяется на условиях GNU General Public License версии 3 только. Полный текст лицензии — в файле [`LICENSE-GPL-3.0.txt`](LICENSE-GPL-3.0.txt) (источник: https://www.gnu.org/licenses/gpl-3.0.txt). Исходный код доступен по ссылке из таблицы выше. Файл не изменялся.
 
+## GPL-3.0-or-later
+
+Относится к файлу: Marlowww+.
+
+Распространяется на условиях GNU General Public License версии 3 или любой более поздней версии. Текст лицензии — в файле [`LICENSE-GPL-3.0.txt`](LICENSE-GPL-3.0.txt). Файл не изменялся.
+
+## MPL-2.0
+
+Относится к файлу: Chat Heads (dzwdz).
+
+Mozilla Public License Version 2.0. Полный текст — в файле [`LICENSE-MPL-2.0.txt`](LICENSE-MPL-2.0.txt) (источник: https://www.mozilla.org/media/MPL/2.0/index.txt). Исходный код: https://github.com/dzwdz/chat_heads. Файл не изменялся.
+
+## AGPL-3.0-only
+
+Относится к файлу: VeinMiner (Miraculixx).
+
+GNU Affero General Public License версии 3 только. Полный текст — в файле [`LICENSE-AGPL-3.0.txt`](LICENSE-AGPL-3.0.txt) (источник: https://www.gnu.org/licenses/agpl-3.0.txt). Исходный код: https://github.com/MiraculixxT/Veinminer. Файл не изменялся.
+
 ## MIT
 
-Относится к файлам: Mod Menu (Prospector), Cull Leaves (Motschen), Freecam (hashalite).
+Относится к файлам: Mod Menu (Prospector), Reese's Sodium Options (FlashyReese), Cull Leaves (Motschen), Freecam (hashalite), e4mc (vgskye), Accurate Block Placement Reborn (Kaddicus), Mellow (TheCMK), Motschen's Better Leaves (Motschen), Fast Better Grass (robotkoer).
 
 ```text
 MIT License
@@ -125,7 +167,14 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <https://unlicense.org/>
 ```
 
+## CC-BY-NC-SA-4.0
+
+Относится к файлам: Jade (Snownee), New Glowing Ores (GridExpert), Default Dark Mode (nebulr).
+
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. Файлы распространяются без изменений, только для некоммерческого использования, с указанием авторов. Полный текст лицензии: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.ru. Страницы проектов на Modrinth: `https://modrinth.com/mod/jade`, `https://modrinth.com/resourcepack/new-glowing-ores`, `https://modrinth.com/resourcepack/default-dark-mode`.
+
 ## Примечания
 
 - Minecraft — товарный знак Mojang Studios. Этот сайт не связан с Mojang Studios и Microsoft.
-- Моды, лицензии которых не разрешают перепубликацию (например, Sodium или шейдер-паки), здесь не размещаются — их можно скачать на официальных страницах авторов.
+- Дополнения, лицензии которых не разрешают перепубликацию (например, Sodium, Complementary, BSL, Xaero's, карты и другие), здесь не размещаются — их можно скачать на официальных страницах авторов.
+- Файлы, превышающие технические ограничения загрузки (JEI, Distant Horizons, Noble Shaders и др.), также не размещены — ссылки на них есть в каталоге ModHub.

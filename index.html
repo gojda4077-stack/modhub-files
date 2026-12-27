@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>ModHub Files — скачать моды для Minecraft 1.21.1 (Fabric)</title>
-<meta name="description" content="ModHub Files — прямые ссылки на файлы модов Minecraft 1.21.1 (Fabric) с открытыми лицензиями: скачивание сразу с сайта, без переходов.">
+<title>ModHub Files — скачать моды, шейдеры и ресурс-паки для Minecraft 1.21.1</title>
+<meta name="description" content="ModHub Files — прямые ссылки на файлы модов, шейдеров и ресурс-паков Minecraft 1.21.1 с открытыми лицензиями: скачивание сразу с сайта, без переходов.">
 <meta name="theme-color" content="#0b0807">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 22 7 12 12 2 7Z' fill='%237cc646'/%3E%3Cpath d='M2 7 12 12 12 22 2 17Z' fill='%237a5335'/%3E%3Cpath d='M22 7 12 12 12 22 22 17Z' fill='%235a3c26'/%3E%3C/svg%3E">
 <style>
@@ -132,11 +132,11 @@ h1 .orange{color:var(--orange);text-shadow:0 0 44px rgba(255,106,19,.35)}
 
 <main class="wrap">
   <section class="hero" aria-labelledby="pageTitle">
-    <p class="kicker">Файлы модов · Minecraft 1.21.1 · Fabric</p>
+    <p class="kicker">Моды, шейдеры и паки · Minecraft 1.21.1</p>
     <h1 id="pageTitle">СКАЧИВАЙ <span class="orange">НАПРЯМУЮ</span></h1>
-    <p class="sub">13 модов с открытыми лицензиями — MIT, LGPL, BSD, GPL и Unlicense. Файлы <b>.jar</b> лежат прямо на этом сайте: нажимаешь «Скачать» — загрузка начинается сразу, без переходов на другие ресурсы.</p>
+    <p class="sub">31 файл: моды, шейдеры и ресурс-паки с открытыми лицензиями — MIT, LGPL, BSD, GPL, AGPL, MPL, Unlicense и CC BY-NC-SA. Файлы лежат прямо на этом сайте: нажимаешь «Скачать» — загрузка начинается сразу, без переходов на другие ресурсы.</p>
     <ul class="facts">
-      <li>13 файлов</li>
+      <li>31 файл</li>
       <li>Контрольные суммы SHA-1 сверены</li>
       <li>Только открытые лицензии</li>
     </ul>
@@ -145,7 +145,7 @@ h1 .orange{color:var(--orange);text-shadow:0 0 44px rgba(255,106,19,.35)}
   <section class="section" id="files" aria-labelledby="filesTitle">
     <div class="sec-head">
       <h2 class="sec-title" id="filesTitle">ФАЙЛЫ <span style="color:var(--orange)">МОДОВ</span></h2>
-      <p class="sec-note">Все моды — для Minecraft 1.21.1 на Fabric. Нажмите «Скачать .jar» — файл загрузится с этого сайта.</p>
+      <p class="sec-note">Моды — для Fabric 1.21.1, шейдеры — для Iris или OptiFine, ресурс-паки — для 1.21.1. Нажмите «Скачать» — файл загрузится с этого сайта.</p>
     </div>
     <div class="toolbar">
       <label class="search">
@@ -162,7 +162,7 @@ h1 .orange{color:var(--orange);text-shadow:0 0 44px rgba(255,106,19,.35)}
   <section class="section" id="how" aria-labelledby="howTitle">
     <div class="sec-head">
       <h2 class="sec-title" id="howTitle">КАК <span style="color:var(--orange)">УСТАНОВИТЬ</span></h2>
-      <p class="sec-note">Моды ставятся в папку mods. Iris Shaders дополнительно требует Sodium — ссылка есть в его карточке.</p>
+      <p class="sec-note">Моды ставятся в папку mods, шейдеры — в shaderpacks, ресурс-паки — в resourcepacks. Iris Shaders требует Sodium — ссылка есть в его карточке.</p>
     </div>
     <div class="steps">
       <article class="step">
@@ -178,7 +178,7 @@ h1 .orange{color:var(--orange);text-shadow:0 0 44px rgba(255,106,19,.35)}
       <article class="step">
         <div class="step-num">03</div>
         <h3>Положите файлы в mods</h3>
-        <p>Откройте <code>%appdata%\.minecraft\mods</code> (Windows) или <code>~/Library/Application Support/minecraft/mods</code> (macOS), скопируйте туда все .jar и запускайте игру через профиль Fabric 1.21.1.</p>
+        <p>Откройте <code>%appdata%\.minecraft\mods</code> (Windows) или <code>~/Library/Application Support/minecraft/mods</code> (macOS), скопируйте туда все .jar и запускайте игру через профиль Fabric 1.21.1. Шейдеры (.zip) кладите в <code>shaderpacks</code>, ресурс-паки (.zip) — в <code>resourcepacks</code>, не распаковывая.</p>
       </article>
     </div>
     <div class="note">
@@ -248,7 +248,61 @@ var FILES = [
     proj:"https://modrinth.com/mod/carry-on", src:"https://github.com/Tschipp/CarryOn" },
   { n:"Sound Physics Remastered", a:"henkelmax", f:"sound-physics-remastered-fabric-1.21.1-1.5.5.jar", v:"1.5.5", lic:"GPL-3.0", licId:"GPL-3.0-only", s:208729,
     d:"Реалистичная физика звука: эхо, отражения и поглощение в зависимости от материала блоков вокруг. Версия beta.",
-    proj:"https://modrinth.com/mod/sound-physics-remastered", src:"https://github.com/henkelmax/sound-physics-remastered" }
+    proj:"https://modrinth.com/mod/sound-physics-remastered", src:"https://github.com/henkelmax/sound-physics-remastered" },
+  { n:"Sodium Extra", a:"FlashyReese", f:"sodium-extra-fabric-0.9.7-mc1.21.1.jar", v:"0.9.7", lic:"LGPL-3.0", licId:"LGPL-3.0-only", s:492969,
+    d:"Расширяет настройки Sodium: анимации, частицы, туман, небо, погода и другие визуальные опции.",
+    proj:"https://modrinth.com/mod/sodium-extra", src:"https://github.com/FlashyReese/sodium-extra-fabric", req:"Требует Sodium — скачайте его на официальной странице Modrinth.", reqUrl:"https://modrinth.com/mod/sodium" },
+  { n:"Reese's Sodium Options", a:"FlashyReese", f:"reeses-sodium-options-fabric-2.2.9-mc1.21.1.jar", v:"2.2.9", lic:"MIT", licId:"MIT", s:265239,
+    d:"Более удобное меню настроек Sodium: вкладки, поиск и компактная группировка параметров.",
+    proj:"https://modrinth.com/mod/reeses-sodium-options", src:"https://github.com/FlashyReese/reeses-sodium-options", req:"Требует Sodium — скачайте его на официальной странице Modrinth.", reqUrl:"https://modrinth.com/mod/sodium" },
+  { n:"Continuity", a:"Pepper_Bell", f:"continuity-3.0.0-1.21.jar", v:"3.0.0", lic:"LGPL-3.0", licId:"LGPL-3.0-only", s:1014044,
+    d:"Соединённые и эмиссивные текстуры как в OptiFine, но без самого OptiFine. Плюс встроенные ресурс-паки.",
+    proj:"https://modrinth.com/mod/continuity", src:"https://github.com/PepperCode1/Continuity" },
+  { n:"[EMF] Entity Model Features", a:"Traben", f:"entity_model_features-3.3.17-1.21-fabric.jar", v:"3.3.17", lic:"LGPL-3.0", licId:"LGPL-3.0-only", s:676268,
+    d:"Пользовательские модели мобов в формате OptiFine CEM для Fabric, Forge, NeoForge и Quilt.",
+    proj:"https://modrinth.com/mod/entity-model-features", src:"https://github.com/Traben-0/Entity_Model_Features" },
+  { n:"[ETF] Entity Texture Features", a:"Traben", f:"entity_texture_features-7.2.11-1.21-fabric.jar", v:"7.2.11", lic:"LGPL-3.0", licId:"LGPL-3.0-only", s:830397,
+    d:"Мерцающие и случайные текстуры сущностей через ресурс-пакеты, совместимые с форматом OptiFine.",
+    proj:"https://modrinth.com/mod/entitytexturefeatures", src:"https://github.com/Traben-0/Entity_Texture_Features" },
+  { n:"Jade", a:"Snownee", f:"Jade-1.21.1-Fabric-15.10.6.jar", v:"15.10.6", lic:"CC BY-NC-SA 4.0", licId:"CC-BY-NC-SA-4.0", s:740746,
+    d:"Подсказка сверху экрана с информацией о блоке или существе, на которое вы смотрите.",
+    proj:"https://modrinth.com/mod/jade", src:"https://github.com/Snownee/Jade" },
+  { n:"Chat Heads", a:"dzwdz", f:"chat_heads-0.15.7-fabric-1.21.jar", v:"0.15.7", lic:"MPL-2.0", licId:"MPL-2.0", s:86944,
+    d:"Добавляет головы игроков рядом с сообщениями в чате, чтобы сразу понимать, кто пишет.",
+    proj:"https://modrinth.com/mod/chat-heads", src:"https://github.com/dzwdz/chat_heads" },
+  { n:"e4mc", a:"vgskye", f:"e4mc-fabric-6.2.3.jar", v:"6.2.3", lic:"MIT", licId:"MIT", s:663705,
+    d:"Открывает локальный мир для друзей по ссылке без настройки роутера и пробросов портов.",
+    proj:"https://modrinth.com/mod/e4mc", src:"https://github.com/vgskye/e4mc-minecraft-architectury" },
+  { n:"VeinMiner", a:"Miraculixx", f:"veinminer-fabric-2.14.1-1.21.1.jar", v:"2.14.1", lic:"AGPL-3.0", licId:"AGPL-3.0-only", s:1300728,
+    d:"Одна жила — один удар: соседние блоки руды разрушаются автоматически, экономя время на добыче.",
+    proj:"https://modrinth.com/mod/veinminer", src:"https://github.com/MiraculixxT/Veinminer" },
+  { n:"Accurate Block Placement Reborn", a:"Kaddicus", f:"AccurateBlockPlacement-Reborn-1.4.10-mc-1.20.5-1.21.1.jar", v:"1.4.10", lic:"MIT", licId:"MIT", s:48156,
+    d:"Точная установка блоков на ходу: блок встаёт в нужное место, даже если вы быстро двигаетесь.",
+    proj:"https://modrinth.com/mod/accurate-block-placement-reborn", src:"https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn" },
+  { n:"PatPat [Mod & Plugin]", a:"LopyMine", f:"PatPat-1.3.1-1.21.1-fabric.jar", v:"1.3.1", lic:"LGPL-3.0", licId:"LGPL-3.0-only", s:1235516,
+    d:"Позволяет погладить почти любое живое существо — от кролика до дракона — через Shift + правая кнопка мыши.",
+    proj:"https://modrinth.com/mod/patpat", src:"https://github.com/LopyMine/PatPat" },
+  { n:"Mellow", a:"TheCMK", f:"mellow-3.5.1.zip", v:"3.5.1", lic:"MIT", licId:"MIT", s:1973313, g:"Шейдер · Iris / OptiFine",
+    d:"Мягкое, живописное освещение без лишней нагрузки: объёмные тени и тёплые тона делают мир уютнее. Шейдерпак для Iris или OptiFine (папка shaderpacks).",
+    proj:"https://modrinth.com/shader/mellow", src:"https://codeberg.org/TheCMK/mellow-shader" },
+  { n:"MakeUp - Ultra Fast", a:"KDXavier", f:"makeup-ultra-fast-9.6b.zip", v:"9.6b", lic:"LGPL-3.0+", licId:"LGPL-3.0-or-later", s:406863, g:"Шейдер · Iris / OptiFine",
+    d:"Быстрый шейдер для слабых ПК: чёткая картинка, тени, отражения в воде, объёмные облака и настраиваемая цветовая палитра. Папка shaderpacks.",
+    proj:"https://modrinth.com/shader/makeup-ultra-fast-shaders", src:"https://github.com/javiergcim/MakeUpUltraFast" },
+  { n:"New Glowing Ores", a:"GridExpert", f:"new-glowing-ores-2.0-1.21-border.zip", v:"2.0 Border", lic:"CC BY-NC-SA 4.0", licId:"CC-BY-NC-SA-4.0", s:344937, g:"Ресурс-пак · 1.21.1",
+    d:"Заставляет все виды руд мягко светиться в темноте, а версия с границами добавляет контуры вокруг рудных блоков. Папка resourcepacks.",
+    proj:"https://modrinth.com/resourcepack/new-glowing-ores", src:"" },
+  { n:"Motschen's Better Leaves", a:"Motschen", f:"better-leaves-9.6.zip", v:"9.6", lic:"MIT", licId:"MIT", s:1977146, g:"Ресурс-пак · 1.21.1",
+    d:"Делает листву объёмнее и гуще, добавляя дополнительные слои к блокам листвы. Пак оптимизирован под высокий FPS.",
+    proj:"https://modrinth.com/resourcepack/better-leaves", src:"https://github.com/TeamMidnightDust/BetterLeavesLite" },
+  { n:"Marlowww+", a:"KhayHank", f:"marlowww-plus-1.21.11.zip", v:"1.21.11", lic:"GPL-3.0+", licId:"GPL-3.0-or-later", s:1903620, g:"Ресурс-пак · 1.21.1",
+    d:"Детализированный PvP-пак 32x: чёткие элитры, броня и снаряжение, обновлённые иконки инвентаря, шрифты и элементы интерфейса.",
+    proj:"https://modrinth.com/resourcepack/marlowww-plus", src:"" },
+  { n:"Fast Better Grass", a:"robotkoer", f:"fast-better-grass-26.2.zip", v:"26.2", lic:"MIT", licId:"MIT", s:10928, g:"Ресурс-пак · 1.21.1",
+    d:"Аналог опции Better Grass из OptiFine, реализованный ресурс-паком: трава выглядит естественнее, моды не нужны.",
+    proj:"https://modrinth.com/resourcepack/fast-better-grass", src:"https://github.com/Fabulously-Optimized/fabulously-optimized/tree/main/Resource%20Packs/Fast%20Better%20Grass" },
+  { n:"Default Dark Mode", a:"nebulr", f:"default-dark-mode-2026.12.0-1.21.2.zip", v:"2026.12.0", lic:"CC BY-NC-SA 4.0", licId:"CC-BY-NC-SA-4.0", s:750305, g:"Ресурс-пак · 1.21.1",
+    d:"Перекрашивает меню, инвентарь и другие окна в тёмные тона, сохраняя оригинальные текстуры игры.",
+    proj:"https://modrinth.com/resourcepack/default-dark-mode", src:"https://github.com/nebuIr/Default-Dark-Mode" }
 ];
 
 function esc(s){ return String(s).replace(/[&<>"']/g, function(ch){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch]; }); }
@@ -281,14 +335,15 @@ function matches(m){
 }
 function cardHTML(m){
   var kb = Math.round(m.s / 1024) + " КБ";
+  var ext = m.f.split(".").pop();
   return '<article class="card">' +
     '<div class="head"><span class="ico">' + pixelIcon(m.n) + '</span><div><h3>' + esc(m.n) + '<em>v' + esc(m.v) + '</em></h3>' +
-    '<p class="by">автор: ' + esc(m.a) + ' · лицензия <b>' + esc(m.lic) + '</b> · Fabric · 1.21.1</p></div></div>' +
+    '<p class="by">автор: ' + esc(m.a) + ' · лицензия <b>' + esc(m.lic) + '</b> · ' + esc(m.g || "Fabric · 1.21.1") + '</p></div></div>' +
     '<p class="desc">' + esc(m.d) + '</p>' +
     (m.req ? '<p class="req">' + esc(m.req).replace("официальной странице Modrinth", '<a href="' + esc(m.reqUrl) + '" target="_blank" rel="noopener">официальной странице Modrinth ↗</a>') + '</p>' : "") +
-    '<div class="foot"><span class="size">' + kb + ' · .jar</span>' +
-    '<a class="dl" href="' + encodeURI(m.f) + '" download="' + esc(m.f) + '"><span>Скачать .jar ↓</span></a></div>' +
-    '<div class="links"><a href="' + esc(m.proj) + '" target="_blank" rel="noopener">Modrinth ↗</a><a href="' + esc(m.src) + '" target="_blank" rel="noopener">Исходный код ↗</a></div>' +
+    '<div class="foot"><span class="size">' + kb + ' · .' + esc(ext) + '</span>' +
+    '<a class="dl" href="' + encodeURI(m.f) + '" download="' + esc(m.f) + '"><span>Скачать .' + esc(ext) + ' ↓</span></a></div>' +
+    '<div class="links"><a href="' + esc(m.proj) + '" target="_blank" rel="noopener">Modrinth ↗</a>' + (m.src ? '<a href="' + esc(m.src) + '" target="_blank" rel="noopener">Исходный код ↗</a>' : "") + '</div>' +
   '</article>';
 }
 function render(){
